@@ -1,0 +1,78 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  darkMode: "class",
+  theme: {
+    extend: {
+      "colors": {
+        "surface": "#faf9fe",
+        "surface-container": "#eeedf2",
+        "error-container": "#ffdad6",
+        "surface-container-low": "#f4f3f8",
+        "secondary-fixed-dim": "#76d6d5",
+        "secondary-container": "#90efef",
+        "on-secondary-container": "#006e6e",
+        "surface-variant": "#e3e2e7",
+        "on-tertiary-container": "#4f3e00",
+        "on-background": "#1a1b1f",
+        "primary-container": "#002d62",
+        "on-secondary-fixed": "#002020",
+        "on-surface": "#1a1b1f",
+        "on-secondary": "#ffffff",
+        "primary-fixed": "#d7e2ff",
+        "on-primary": "#ffffff",
+        "outline-variant": "#c4c6d1",
+        "on-tertiary-fixed": "#241a00",
+        "on-error": "#ffffff",
+        "surface-container-highest": "#e3e2e7",
+        "on-secondary-fixed-variant": "#004f4f",
+        "primary": "#6B46FE",
+        "primary-light": "#8E72FF",
+        "on-primary-container": "#7796d1",
+        "inverse-primary": "#abc7ff",
+        "inverse-surface": "#2f3034",
+        "inverse-on-surface": "#f1f0f5",
+        "primary-fixed-dim": "#abc7ff",
+        "outline": "#747781",
+        "tertiary-fixed": "#ffe088",
+        "surface-tint": "#3e5e95",
+        "background": "#faf9fe",
+        "surface-bright": "#faf9fe",
+        "error": "#ba1a1a",
+        "on-tertiary-fixed-variant": "#574500",
+        "on-surface-variant": "#43474f",
+        "tertiary-fixed-dim": "#e9c349",
+        "on-primary-fixed-variant": "#24467c",
+        "tertiary-container": "#cca730",
+        "secondary-fixed": "#93f2f2",
+        "surface-container-high": "#e8e7ed",
+        "secondary": "#006a6a",
+        "on-tertiary": "#ffffff",
+        "on-error-container": "#93000a",
+        "on-primary-fixed": "#001b3f",
+        "surface-container-lowest": "#ffffff",
+        "tertiary": "#735c00",
+        "surface-dim": "#dad9df"
+      },
+      "borderRadius": {
+        "DEFAULT": "0.25rem",
+        "lg": "0.5rem",
+        "xl": "0.75rem",
+        "full": "9999px"
+      },
+      "fontFamily": {
+        "headline": ["Plus Jakarta Sans"],
+        "body": ["Manrope"],
+        "label": ["Manrope"]
+      }
+    },
+  },
+  plugins: [
+    require('@tailwindcss/forms'),
+    require('@tailwindcss/container-queries'),
+    require('tailwindcss-animate'),
+  ],
+}

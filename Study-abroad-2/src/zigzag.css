@@ -1,0 +1,86 @@
+@keyframes zigzag-left {
+  0% { opacity: 0; transform: translateX(-60px) skewY(-4deg); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes zigzag-right {
+  0% { opacity: 0; transform: translateX(60px) skewY(4deg); }
+  100% { opacity: 1; transform: none; }
+}
+.animate-zigzag-left {
+  animation: zigzag-left 0.6s cubic-bezier(0.4,0,0.2,1) both;
+}
+.animate-zigzag-right {
+  animation: zigzag-right 0.6s cubic-bezier(0.4,0,0.2,1) both;
+}
+
+@keyframes stepper-zigzag-left {
+  0% {
+    opacity: 0;
+    transform: translateX(-120vw) translateY(28px) skewY(-8deg) rotate(-2deg);
+  }
+  18% {
+    opacity: 0.45;
+    transform: translateX(-78vw) translateY(22px) skewY(-7deg) rotate(-1.5deg);
+  }
+  38% {
+    opacity: 0.9;
+    transform: translateX(-24vw) translateY(6px) skewY(-4deg) rotate(-0.8deg);
+  }
+  60% {
+    opacity: 1;
+    transform: translateX(30px) translateY(-13px) skewY(4deg) rotate(1deg);
+  }
+  74% {
+    transform: translateX(-20px) translateY(9px) skewY(-3deg) rotate(-0.8deg);
+  }
+  86% {
+    transform: translateX(11px) translateY(-5px) skewY(1.5deg) rotate(0.4deg);
+  }
+  94% {
+    transform: translateX(-4px) translateY(2px) skewY(-0.5deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) translateY(0) skewY(0) rotate(0);
+  }
+}
+
+@keyframes stepper-zigzag-right {
+  0% {
+    opacity: 0;
+    transform: translateX(120vw) translateY(28px) skewY(8deg) rotate(2deg);
+  }
+  18% {
+    opacity: 0.45;
+    transform: translateX(78vw) translateY(22px) skewY(7deg) rotate(1.5deg);
+  }
+  38% {
+    opacity: 0.9;
+    transform: translateX(24vw) translateY(6px) skewY(4deg) rotate(0.8deg);
+  }
+  60% {
+    opacity: 1;
+    transform: translateX(-30px) translateY(-13px) skewY(-4deg) rotate(-1deg);
+  }
+  74% {
+    transform: translateX(20px) translateY(9px) skewY(3deg) rotate(0.8deg);
+  }
+  86% {
+    transform: translateX(-11px) translateY(-5px) skewY(-1.5deg) rotate(-0.4deg);
+  }
+  94% {
+    transform: translateX(4px) translateY(2px) skewY(0.5deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) translateY(0) skewY(0) rotate(0);
+  }
+}
+
+.animate-stepper-zigzag-left {
+  animation: stepper-zigzag-left 1.6s cubic-bezier(0.28, 0.02, 0.18, 1) both;
+}
+
+.animate-stepper-zigzag-right {
+  animation: stepper-zigzag-right 1.6s cubic-bezier(0.28, 0.02, 0.18, 1) both;
+}

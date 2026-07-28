@@ -1,0 +1,113 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run inner Vite Dev Server",
+			"type": "shell",
+			"command": "cd Study-abroad-2 && npm run dev",
+			"isBackground": true
+		},
+		{
+			"label": "Run Vite Dev Server PS",
+			"type": "shell",
+			"command": "Set-Location Study-abroad-2; npm run dev",
+			"isBackground": true
+		},
+		{
+			"label": "Run Vite Dev Foreground",
+			"type": "shell",
+			"command": "Set-Location Study-abroad-2; npm run dev",
+			"isBackground": false
+		},
+		{
+			"label": "Run Vite Dev Foreground",
+			"type": "shell",
+			"command": "Set-Location Study-abroad-2; npm run dev",
+			"isBackground": false
+		},
+		{
+			"label": "Build Vite App",
+			"type": "shell",
+			"command": "Set-Location Study-abroad-2; npm run build",
+			"isBackground": false
+		},
+		{
+			"label": "Build Vite App",
+			"type": "shell",
+			"command": "Set-Location Study-abroad-2; npm run build",
+			"isBackground": false
+		},
+		{
+			"label": "Build Vite App",
+			"type": "shell",
+			"command": "Set-Location Study-abroad-2; npm run build",
+			"isBackground": false
+		},
+		{
+			"label": "Build Vite App",
+			"type": "shell",
+			"command": "Set-Location Study-abroad-2; npm run build",
+			"isBackground": false
+		},
+		{
+			"label": "Build Vite App",
+			"type": "shell",
+			"command": "Set-Location Study-abroad-2; npm run build",
+			"isBackground": false
+		},
+		{
+			"label": "Build Vite App",
+			"type": "shell",
+			"command": "Set-Location Study-abroad-2; npm run build",
+			"isBackground": false
+		},
+		{
+			"label": "Build Vite App",
+			"type": "shell",
+			"command": "Set-Location Study-abroad-2; npm run build",
+			"isBackground": false
+		},
+		{
+			"label": "Build Vite App",
+			"type": "shell",
+			"command": "Set-Location Study-abroad-2; npm run build",
+			"isBackground": false
+		},
+		{
+			"label": "Build Vite App",
+			"type": "shell",
+			"command": "Set-Location Study-abroad-2; npm run build",
+			"isBackground": false
+		},
+		{
+			"label": "Build Vite App",
+			"type": "shell",
+			"command": "Set-Location Study-abroad-2; npm run build",
+			"isBackground": false
+		},
+		{
+			"label": "Build Vite App",
+			"type": "shell",
+			"command": "Set-Location Study-abroad-2; npm run build",
+			"isBackground": false
+		},
+		{
+			"label": "Build Vite App",
+			"type": "shell",
+			"command": "Set-Location Study-abroad-2; npm run build",
+			"isBackground": false
+		},
+		{
+			"label": "Build Vite App",
+			"type": "shell",
+			"command": "Set-Location Study-abroad-2; npm run build",
+			"isBackground": false
+		},
+		{
+			"label": "Build Vite App",
+			"type": "shell",
+			"command": "Set-Location Study-abroad-2; npm run build",
+			"isBackground": false
+		}
+	]
+}
